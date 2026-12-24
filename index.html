@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amrit Bashyal — Computer Engineering Student</title>
+  <meta name="description" content="Personal website of Amrit Bashyal (bashyalamrit.com.np), a computer engineering student learning software, hardware, and computing fundamentals.">
+  <meta name="author" content="Amrit Bashyal">
+  <meta name="theme-color" content="#FAF9F6">
+  <link rel="canonical" href="https://bashyalamrit.com.np/">
+
+  <!-- Open Graph / Link Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bashyalamrit.com.np/">
+  <meta property="og:title" content="Amrit Bashyal — Computer Engineering Student">
+  <meta property="og:description" content="Just a normal computer engineering student learning how software, hardware, and systems fit together.">
+  <meta property="og:image" content="https://bashyalamrit.com.np/assets/hero-desk.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts: Newsreader (Editorial Serif), Inter (Sans), JetBrains Mono (Technical Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="brand-home" aria-label="Amrit Bashyal home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>bashyalamrit.com.np</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="#about" id="nav-about">About</a>
+        <a class="nav-link" href="#learning" id="nav-learning">Learning</a>
+        <a class="nav-link" href="#projects" id="nav-projects">Projects</a>
+        <a class="nav-link" href="#path" id="nav-path">Path</a>
+        <a class="nav-link" href="#connect" id="nav-connect">Connect</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-mobile"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile navigation">
+    <div class="nav-mobile-links">
+      <a href="#about" data-mobile-link>About <span>01</span></a>
+      <a href="#learning" data-mobile-link>Learning <span>02</span></a>
+      <a href="#projects" data-mobile-link>Projects <span>03</span></a>
+      <a href="#path" data-mobile-link>Path <span>04</span></a>
+      <a href="#connect" data-mobile-link>Connect <span>05</span></a>
+    </div>
+    <p class="nav-mobile-note">bashyalamrit.com.np · Computer Engineering Student</p>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta">
+            <span>bashyalamrit.com.np</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Nepal</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Student Notebook</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-heading">
+            Amrit <em>Bashyal</em>
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer engineering student — just learning, building things one step at a time.
+          </p>
+
+          <p class="hero-body">
+            Just a normal student with a quiet corner on the web. I am using this space to keep track of what I study, document small experiments, and grow the site as I learn more.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="#learning" id="cta-learning">
+              <span>See what I'm learning</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="link-editorial" href="#projects" id="cta-projects">
+              <span>Browse projects &amp; notes</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 12L12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-figure reveal is-visible">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-desk.jpg"
+              alt="Minimalist wooden study desk with an open graph notebook, mechanical pencil, and closed laptop in soft morning sunlight"
+              width="896"
+              height="1120"
+              loading="eager"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="figure-caption">
+            <span>Fig. 01 — Quiet desk, open notebook</span>
+            <span>Est. 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 01 / About -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <p class="section-index">01 / About</p>
+          </div>
+
+          <div>
+            <h2 class="section-title" id="about-heading">A simple place to start</h2>
+
+            <div class="about-content" style="margin-top: 1.75rem;">
+              <div class="prose-editorial reveal">
+                <p>
+                  I'm a <strong>computer engineering student</strong> currently focused on the basics — learning how code turns into working software, how circuits and logic gates think, and how computers actually run under the hood.
+                </p>
+                <p>
+                  I don't have a long list of big titles or polished case studies yet, and that's completely fine. Registering <strong>bashyalamrit.com.np</strong> felt like a good excuse to build something real of my own instead of waiting until everything is perfect.
+                </p>
+                <p>
+                  As classes, coursework, and side projects move forward, this page will stay updated with honest notes on what I'm building and figuring out along the way.
+                </p>
+              </div>
+
+              <dl class="facts-ledger reveal" aria-label="Profile summary">
+                <div class="facts-row">
+                  <dt class="facts-label">Name</dt>
+                  <dd class="facts-value">Amrit Bashyal</dd>
+                </div>
+                <div class="facts-row">
+                  <dt class="facts-label">Role</dt>
+                  <dd class="facts-value">Computer Engineering Student</dd>
+                </div>
+                <div class="facts-row">
+                  <dt class="facts-label">Domain</dt>
+                  <dd class="facts-value">bashyalamrit.com.np</dd>
+                </div>
+                <div class="facts-row">
+                  <dt class="facts-label">Location</dt>
+                  <dd class="facts-value">Nepal</dd>
+                </div>
+                <div class="facts-row">
+                  <dt class="facts-label">Status</dt>
+                  <dd class="facts-value">Just learning</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figure class="editorial-banner reveal">
+              <img
+                src="assets/study-flatlay.jpg"
+                alt="Minimal overhead flat-lay of a small breadboard, printed circuit board corner, dark blue clothbound notebook, and fine black drafting pen on cream paper"
+                width="1280"
+                height="560"
+                loading="lazy"
+                decoding="async"
+              >
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Currently Learning -->
+    <section class="section" id="learning" aria-labelledby="learning-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">02 / Learning</p>
+          <div>
+            <h2 class="section-title" id="learning-heading">What I'm studying &amp; practicing</h2>
+            <p class="section-lead">
+              An honest index of the core computer engineering topics on my desk right now. Click any row to read a short note.
+            </p>
+          </div>
+        </div>
+
+        <div class="learning-toolbar" role="tablist" aria-label="Filter learning topics">
+          <button class="filter-tab is-active" id="filter-all" type="button" role="tab" aria-selected="true" data-filter="all">All (6)</button>
+          <button class="filter-tab" id="filter-software" type="button" role="tab" aria-selected="false" data-filter="software">Software</button>
+          <button class="filter-tab" id="filter-systems" type="button" role="tab" aria-selected="false" data-filter="systems">Systems</button>
+          <button class="filter-tab" id="filter-foundations" type="button" role="tab" aria-selected="false" data-filter="foundations">Foundations</button>
+        </div>
+
+        <div class="learning-list" id="learning-list">
+          <article class="learning-item is-open reveal" data-category="software">
+            <button class="learning-trigger" id="learn-btn-1" type="button" aria-expanded="true" aria-controls="learn-panel-1">
+              <span class="learning-num">01</span>
+              <span class="learning-name">Programming Fundamentals</span>
+              <span class="learning-stage">Practicing</span>
+              <span class="learning-plus" aria-hidden="true"></span>
+            </button>
+            <div class="learning-panel" id="learn-panel-1" role="region" aria-labelledby="learn-btn-1">
+              <div class="learning-panel-inner">
+                <div class="learning-detail">
+                  <p>Writing small, readable programs to build strong problem-solving habits — focusing on clear logic, memory basics, debugging, and breaking big problems into smaller functions.</p>
+                  <ul class="learning-topics">
+                    <li>C &amp; Python basics</li>
+                    <li>Control flow &amp; functions</li>
+                    <li>Debugging &amp; clean code</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="learning-item reveal" data-category="foundations">
+            <button class="learning-trigger" id="learn-btn-2" type="button" aria-expanded="false" aria-controls="learn-panel-2">
+              <span class="learning-num">02</span>
+              <span class="learning-name">Data Structures &amp; Algorithms</span>
+              <span class="learning-stage">Building basics</span>
+              <span class="learning-plus" aria-hidden="true"></span>
+            </button>
+            <div class="learning-panel" id="learn-panel-2" role="region" aria-labelledby="learn-btn-2">
+              <div class="learning-panel-inner">
+                <div class="learning-detail">
+                  <p>Understanding how data is organized and how choices between arrays, linked lists, stacks, queues, trees, and sorting methods affect speed and memory.</p>
+                  <ul class="learning-topics">
+                    <li>Arrays &amp; linked lists</li>
+                    <li>Stacks, queues &amp; recursion</li>
+                    <li>Time complexity intuition</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="learning-item reveal" data-category="systems">
+            <button class="learning-trigger" id="learn-btn-3" type="button" aria-expanded="false" aria-controls="learn-panel-3">
+              <span class="learning-num">03</span>
+              <span class="learning-name">Digital Logic &amp; Computer Architecture</span>
+              <span class="learning-stage">Exploring</span>
+              <span class="learning-plus" aria-hidden="true"></span>
+            </button>
+            <div class="learning-panel" id="learn-panel-3" role="region" aria-labelledby="learn-btn-3">
+              <div class="learning-panel-inner">
+                <div class="learning-detail">
+                  <p>Connecting software back to hardware — Boolean algebra, logic gates, number systems, flip-flops, and the core building blocks inside a processor.</p>
+                  <ul class="learning-topics">
+                    <li>Binary &amp; Boolean logic</li>
+                    <li>Combinational circuits</li>
+                    <li>How CPUs execute instructions</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="learning-item reveal" data-category="software">
+            <button class="learning-trigger" id="learn-btn-4" type="button" aria-expanded="false" aria-controls="learn-panel-4">
+              <span class="learning-num">04</span>
+              <span class="learning-name">Web Basics (HTML, CSS &amp; JavaScript)</span>
+              <span class="learning-stage">Building</span>
+              <span class="learning-plus" aria-hidden="true"></span>
+            </button>
+            <div class="learning-panel" id="learn-panel-4" role="region" aria-labelledby="learn-btn-4">
+              <div class="learning-panel-inner">
+                <div class="learning-detail">
+                  <p>Learning how the open web works without hiding behind heavy frameworks right away — semantic markup, responsive layouts, accessibility, and DNS/domain hosting.</p>
+                  <ul class="learning-topics">
+                    <li>Semantic HTML5</li>
+                    <li>Responsive CSS layouts</li>
+                    <li>Vanilla JavaScript &amp; hosting</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="learning-item reveal" data-category="systems">
+            <button class="learning-trigger" id="learn-btn-5" type="button" aria-expanded="false" aria-controls="learn-panel-5">
+              <span class="learning-num">05</span>
+              <span class="learning-name">Operating Systems, Terminal &amp; Git</span>
+              <span class="learning-stage">Practicing</span>
+              <span class="learning-plus" aria-hidden="true"></span>
+            </button>
+            <div class="learning-panel" id="learn-panel-5" role="region" aria-labelledby="learn-btn-5">
+              <div class="learning-panel-inner">
+                <div class="learning-detail">
+                  <p>Getting comfortable with the command line, version control workflows, file systems, and how an operating system manages processes and resources.</p>
+                  <ul class="learning-topics">
+                    <li>Linux CLI &amp; shell basics</li>
+                    <li>Git version control</li>
+                    <li>Processes &amp; file systems</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="learning-item reveal" data-category="foundations">
+            <button class="learning-trigger" id="learn-btn-6" type="button" aria-expanded="false" aria-controls="learn-panel-6">
+              <span class="learning-num">06</span>
+              <span class="learning-name">Engineering Math &amp; Discrete Thinking</span>
+              <span class="learning-stage">Ongoing</span>
+              <span class="learning-plus" aria-hidden="true"></span>
+            </button>
+            <div class="learning-panel" id="learn-panel-6" role="region" aria-labelledby="learn-btn-6">
+              <div class="learning-panel-inner">
+                <div class="learning-detail">
+                  <p>Building the mathematical foundation behind computing — logic proofs, sets, matrices, calculus, and probability that show up everywhere in engineering coursework.</p>
+                  <ul class="learning-topics">
+                    <li>Sets, relations &amp; logic</li>
+                    <li>Calculus &amp; linear algebra</li>
+                    <li>Problem modeling</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Projects & Notes -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">03 / Projects</p>
+          <div>
+            <h2 class="section-title" id="projects-heading">Early builds &amp; room to grow</h2>
+            <p class="section-lead">
+              Starting small on purpose. Real projects will replace these slots as I finish them in class and on my own time.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div>
+              <div class="project-top">
+                <span>No. 01 · Web</span>
+                <span class="project-status">Live</span>
+              </div>
+              <h3 class="project-title">bashyalamrit.com.np</h3>
+              <p class="project-desc">
+                My very first personal website on my own <code>.com.np</code> domain — built with plain HTML, CSS, and JavaScript so it stays fast, simple, and easy to maintain.
+              </p>
+            </div>
+            <div class="project-footer">
+              <span>HTML · CSS · JS</span>
+              <button class="project-detail-btn" id="open-project-1" type="button" data-project="site">
+                Read note →
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div>
+              <div class="project-top">
+                <span>No. 02 · Study</span>
+                <span class="project-status">Ongoing</span>
+              </div>
+              <h3 class="project-title">Coursework &amp; Practice Exercises</h3>
+              <p class="project-desc">
+                Small console programs, lab assignments, and algorithm practice problems from semester classes — keeping solutions organized and revisiting them to write cleaner code.
+              </p>
+            </div>
+            <div class="project-footer">
+              <span>C · Python · Labs</span>
+              <button class="project-detail-btn" id="open-project-2" type="button" data-project="coursework">
+                Read note →
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div>
+              <div class="project-top">
+                <span>No. 03 · Next</span>
+                <span class="project-status">Planned</span>
+              </div>
+              <h3 class="project-title">Next Small Experiment</h3>
+              <p class="project-desc">
+                Saving this slot for the next useful tool, mini web app, or hardware-meets-software experiment I build once I pick the right idea to tackle.
+              </p>
+            </div>
+            <div class="project-footer">
+              <span>To be decided</span>
+              <button class="project-detail-btn" id="open-project-3" type="button" data-project="next">
+                Read note →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Path & Milestones -->
+    <section class="section" id="path" aria-labelledby="path-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">04 / Path</p>
+          <div>
+            <h2 class="section-title" id="path-heading">Education &amp; milestones</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-row reveal">
+            <p class="timeline-date">2026 — Present</p>
+            <div>
+              <h3 class="timeline-title">Launched bashyalamrit.com.np</h3>
+              <p class="timeline-subtitle">Personal domain &amp; digital notebook</p>
+              <p class="timeline-desc">
+                Registered my own <code>.com.np</code> domain and published this minimal first version to learn how static websites, DNS, and custom domains work end to end.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-row reveal">
+            <p class="timeline-date">Current</p>
+            <div>
+              <h3 class="timeline-title">Computer Engineering Student</h3>
+              <p class="timeline-subtitle">Undergraduate studies · Nepal</p>
+              <p class="timeline-desc">
+                Building a steady foundation across programming, mathematics, digital logic, electronics, and systems engineering — learning one semester at a time.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Connect -->
+    <section class="closing-section" id="connect" aria-labelledby="closing-heading">
+      <div class="container closing-grid">
+        <div>
+          <p class="section-index">05 / Connect</p>
+        </div>
+        <div>
+          <h2 class="closing-quote" id="closing-heading">
+            Still early, still curious — <em>just learning</em> as I go.
+          </h2>
+          <p class="closing-note">
+            Feel free to say hello or follow along on Facebook, LinkedIn, or Instagram.
+          </p>
+
+          <ul class="social-links" style="list-style: none;" aria-label="Social profiles">
+            <li>
+              <a class="social-link-row" id="social-facebook" href="https://www.facebook.com/amrit.icon" target="_blank" rel="noopener noreferrer">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                </svg>
+                <span class="social-label">
+                  <span class="social-name">Facebook</span>
+                  <span class="social-handle">@amrit.icon</span>
+                </span>
+                <svg class="social-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link-row" id="social-linkedin" href="https://www.linkedin.com/in/amrit-bashyal-349772456/" target="_blank" rel="noopener noreferrer">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+                <span class="social-label">
+                  <span class="social-name">LinkedIn</span>
+                  <span class="social-handle">amrit-bashyal-349772456</span>
+                </span>
+                <svg class="social-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link-row" id="social-instagram" href="https://www.instagram.com/its_amrit.bsyl/" target="_blank" rel="noopener noreferrer">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+                <span class="social-label">
+                  <span class="social-name">Instagram</span>
+                  <span class="social-handle">@its_amrit.bsyl</span>
+                </span>
+                <svg class="social-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+            </li>
+          </ul>
+
+          <!--
+            OPTIONAL FUTURE LINKS (add when ready):
+            Email:  <a href="mailto:you@bashyalamrit.com.np">Email</a>
+            GitHub: <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub</a>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Amrit Bashyal · bashyalamrit.com.np</p>
+      <div class="footer-links" aria-label="Footer social links">
+        <a href="https://www.facebook.com/amrit.icon" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.linkedin.com/in/amrit-bashyal-349772456/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.instagram.com/its_amrit.bsyl/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <a class="footer-top-link" href="#top" id="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Editorial Project Note Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker" id="modal-kicker">Project Note</p>
+          <h3 class="modal-title" id="modal-title">Title</h3>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4.5 4.5l9 9M13.5 4.5l-9 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-meta" id="modal-meta"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
